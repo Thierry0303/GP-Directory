@@ -31079,5 +31079,63 @@
     "lon": -0.148275,
     "providerName": "Takashi Ito",
     "ar": "Westminster"
+  },
+  {
+    "cqc_id": "1-30670186784",
+    "ods_code": "",
+    "name": "Dr Wayne Cottrell & Co",
+    "address": "30 South Colonnade, Canary Wharf, London",
+    "postcode": "E14 5HX",
+    "phone": "07385278136",
+    "website": "https://www.drwaynecottrell.com/",
+    "specialties": [
+      "consultant",
+      "private-gp"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30670186784",
+    "localAuthority": "Tower Hamlets",
+    "lat": 51.5046228,
+    "lon": -0.0162678,
+    "providerName": "",
+    "ar": "Tower Hamlets"
+  },
+  {
+    "cqc_id": "1-30671364016",
+    "ods_code": "",
+    "name": "WellHeart London",
+    "address": "45  Weymouth Street, London",
+    "postcode": "W1G 8NE",
+    "phone": "02071238600",
+    "website": "https://www.wellheartclinic.com",
+    "specialties": [
+      "private-gp"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30671364016",
+    "localAuthority": "Westminster",
+    "lat": 51.5200273,
+    "lon": -0.1499415,
+    "providerName": "",
+    "ar": "Westminster"
+  },
+  {
+    "cqc_id": "1-30721659275",
+    "ods_code": "",
+    "name": "Drom Clinic",
+    "address": "81-83 Walton Street, London",
+    "postcode": "SW3 2HP",
+    "phone": "07351842001",
+    "website": "https://www.dromclinic.com",
+    "specialties": [
+      "private-gp"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30721659275",
+    "localAuthority": "Kensington and Chelsea",
+    "lat": 51.4944081,
+    "lon": -0.1671865,
+    "providerName": "",
+    "ar": "Kensington & Chelsea"
   }
 ]

@@ -62197,5 +62197,66 @@
     "type": "Private",
     "web": "https://dritoclinic.co.uk",
     "grp": "Takashi Ito"
+  },
+  {
+    "o": "1-30670186784",
+    "n": "Dr Wayne Cottrell & Co",
+    "a": "30 South Colonnade, Canary Wharf, London",
+    "p": "E14 5HX",
+    "ph": "07385278136",
+    "s": null,
+    "c": null,
+    "pcn": "consultant, private-gp",
+    "specs": [
+      "consultant",
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30670186784",
+    "ar": "Tower Hamlets",
+    "la": 51.5046228,
+    "ln": -0.0162678,
+    "type": "Private",
+    "web": "https://www.drwaynecottrell.com/"
+  },
+  {
+    "o": "1-30671364016",
+    "n": "WellHeart London",
+    "a": "45  Weymouth Street, London",
+    "p": "W1G 8NE",
+    "ph": "02071238600",
+    "s": null,
+    "c": null,
+    "pcn": "private-gp",
+    "specs": [
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30671364016",
+    "ar": "Westminster",
+    "la": 51.5200273,
+    "ln": -0.1499415,
+    "type": "Private",
+    "web": "https://www.wellheartclinic.com"
+  },
+  {
+    "o": "1-30721659275",
+    "n": "Drom Clinic",
+    "a": "81-83 Walton Street, London",
+    "p": "SW3 2HP",
+    "ph": "07351842001",
+    "s": null,
+    "c": null,
+    "pcn": "private-gp",
+    "specs": [
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30721659275",
+    "ar": "Kensington & Chelsea",
+    "la": 51.4944081,
+    "ln": -0.1671865,
+    "type": "Private",
+    "web": "https://www.dromclinic.com"
   }
 ]
