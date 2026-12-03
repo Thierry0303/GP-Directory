@@ -1812,6 +1812,13 @@
 "status": "200",
 "strikes": 0
 },
+"https://www.dromclinic.com": {
+"checked": "2026-12-03",
+"ok": true,
+"really_ok": true,
+"status": "200",
+"strikes": 0
+},
 "https://www.drrachelresetcoach.co.ukNorth West London CCG": {
 "checked": "2026-11-13",
 "ok": true,
@@ -1856,6 +1863,13 @@
 },
 "https://www.drwassimtaktouk.com": {
 "checked": "2026-11-08",
+"ok": true,
+"really_ok": true,
+"status": "200",
+"strikes": 0
+},
+"https://www.drwaynecottrell.com/": {
+"checked": "2026-12-03",
 "ok": true,
 "really_ok": true,
 "status": "200",
@@ -5643,6 +5657,13 @@
 },
 "https://www.waterhouseyoung.com": {
 "checked": "2026-11-08",
+"ok": true,
+"really_ok": true,
+"status": "200",
+"strikes": 0
+},
+"https://www.wellheartclinic.com": {
+"checked": "2026-12-03",
 "ok": true,
 "really_ok": true,
 "status": "200",

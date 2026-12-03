@@ -610,8 +610,8 @@
   },
   "E83038": {
     "address": "114 Edgwarebury Lane, Edgware",
-    "lat": 51.622044,
-    "lng": -0.277528,
+    "lat": 51.622055,
+    "lng": -0.277556,
     "name": "Jai Medical Centre",
     "opening": {
       "Friday": "09:30–18:30",
@@ -4431,7 +4431,7 @@
   "E85680": {
     "address": "41-43 Cloister Road, Acton, London",
     "lat": 51.521351,
-    "lng": -0.265575,
+    "lng": -0.265474,
     "name": "Cloister Road Surgery",
     "opening": {
       "Friday": "08:00–18:30",
@@ -4700,8 +4700,8 @@
   },
   "E85713": {
     "address": "77 Lampton Road, Hounslow",
-    "lat": 51.472912,
-    "lng": -0.366593,
+    "lat": 51.471775,
+    "lng": -0.366806,
     "name": "Hounslow Family Practice",
     "opening": {
       "Friday": "08:00–18:30",
@@ -5391,8 +5391,8 @@
   },
   "E86028": {
     "address": "3 Eastbury Road, Northwood",
-    "lat": 51.612022,
-    "lng": -0.423868,
+    "lat": 51.611629,
+    "lng": -0.423896,
     "name": "Eastbury Surgery",
     "opening": {
       "Friday": "08:30–18:30",
@@ -6550,8 +6550,8 @@
   },
   "E87681": {
     "address": "Bayswater Centre 14-18, Newton Road, London",
-    "lat": 51.516273,
-    "lng": -0.191916,
+    "lat": 51.516296,
+    "lng": -0.191656,
     "name": "Newton Medical Centre",
     "opening": {
       "Friday": "08:00–18:30",
@@ -6710,8 +6710,8 @@
   },
   "E87733": {
     "address": "Exmoor Street, London",
-    "lat": 51.522362,
-    "lng": -0.217204,
+    "lat": 51.522198,
+    "lng": -0.217642,
     "name": "The Exmoor Surgery",
     "opening": {
       "Friday": "08:00–18:30",
@@ -7044,8 +7044,8 @@
   },
   "F81062": {
     "address": "300 Fencepiece Road, Ilford",
-    "lat": 51.605511,
-    "lng": 0.083891,
+    "lat": 51.605465,
+    "lng": 0.08386,
     "name": "Chigwell Medical Centre",
     "opening": {
       "Friday": "08:00–18:30",
@@ -9516,8 +9516,8 @@
   },
   "F84013": {
     "address": "2 Egerton Road, Stamford Hill, London",
-    "lat": 51.573647,
-    "lng": -0.070035,
+    "lat": 51.573975,
+    "lng": -0.071479,
     "name": "STAMFORD HILL GROUP PRACTICE",
     "opening": {
       "Friday": "08:00–18:30",
@@ -10173,8 +10173,8 @@
   },
   "F84079": {
     "address": "The Wapping Health Centre, 22 Wapping Lane, London",
-    "lat": 51.506138,
-    "lng": -0.05894,
+    "lat": 51.505337,
+    "lng": -0.058542,
     "name": "The Wapping Group Practice",
     "opening": {
       "Friday": "08:00–18:30",
@@ -11153,8 +11153,8 @@
   },
   "F84719": {
     "address": "4 Homerton Terrace, Hackney, London",
-    "lat": 51.546589,
-    "lng": -0.049488,
+    "lat": 51.546619,
+    "lng": -0.049199,
     "name": "LATIMER HEALTH CENTRE",
     "opening": {
       "Friday": "08:00–18:30",
@@ -12697,8 +12697,8 @@
   },
   "F86022": {
     "address": "61 Cleveland Road, Ilford",
-    "lat": 51.557148,
-    "lng": 0.074235,
+    "lat": 51.556824,
+    "lng": 0.074307,
     "name": "Ilford Medical Centre",
     "opening": {
       "Friday": "08:00–18:30",
@@ -14637,13 +14637,13 @@
     "lng": -0.009153,
     "name": "Burney Street Pms",
     "opening": {
-      "Friday": "09:00–18:00",
-      "Monday": "09:00–18:00",
+      "Friday": "08:00–18:00",
+      "Monday": "08:00–18:00",
       "Saturday": "Closed",
       "Sunday": "Closed",
-      "Thursday": "09:00–18:00",
-      "Tuesday": "09:00–18:00",
-      "Wednesday": "09:00–18:00"
+      "Thursday": "08:00–18:00",
+      "Tuesday": "08:00–18:00",
+      "Wednesday": "08:00–18:00"
     },
     "phone": "02088580631",
     "postcode": "SE10 8EX",
@@ -16692,7 +16692,7 @@
   "G85119": {
     "address": "12 Sternhall Lane, Peckham, London",
     "lat": 51.46677,
-    "lng": -0.067421,
+    "lng": -0.067407,
     "name": "Sternhall Lane Surgery",
     "opening": {
       "Friday": "08:00–18:30",
@@ -16910,8 +16910,8 @@
   },
   "G85136": {
     "address": "114-118 Lower Marsh, Waterloo, London",
-    "lat": 51.500519,
-    "lng": -0.113757,
+    "lat": 51.500675,
+    "lng": -0.113433,
     "name": "Waterloo Health Centre",
     "opening": {
       "Friday": "08:00–18:30",
@@ -20958,8 +20958,8 @@
   },
   "Y01011": {
     "address": "St. Charles Hospital, Exmoor Street, London",
-    "lat": 51.522362,
-    "lng": -0.217204,
+    "lat": 51.522198,
+    "lng": -0.217642,
     "name": "Barlby Surgery",
     "opening": {
       "Friday": "08:00–18:30",

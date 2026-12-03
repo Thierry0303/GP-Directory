@@ -31137,5 +31137,120 @@
     "lon": -0.1671865,
     "providerName": "",
     "ar": "Kensington & Chelsea"
+  },
+  {
+    "cqc_id": "1-29692590879",
+    "ods_code": "",
+    "name": "Enaikidigha Ltd",
+    "address": "16 Pepper Street, London",
+    "postcode": "E14 9RP",
+    "phone": "03338003006",
+    "website": "https://www.healthcity.org.uk",
+    "specialties": [
+      "private-gp"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-29692590879",
+    "localAuthority": "Tower Hamlets",
+    "lat": 51.496486,
+    "lon": -0.0179757,
+    "providerName": "",
+    "ar": "Tower Hamlets"
+  },
+  {
+    "cqc_id": "1-29699291275",
+    "ods_code": "",
+    "name": "Devine Clinic",
+    "address": "4 Cavendish Square, London",
+    "postcode": "W1G 0PG",
+    "phone": "02081034500",
+    "website": "https://www.devineclinic.com",
+    "specialties": [
+      "private-gp"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-29699291275",
+    "localAuthority": "Westminster",
+    "lat": 51.5166324,
+    "lon": -0.1439535,
+    "providerName": "",
+    "ar": "Westminster"
+  },
+  {
+    "cqc_id": "1-30350981305",
+    "ods_code": "",
+    "name": "Nuvia Health London LTD at The HVN Wellbeing Limited (trading as HVN)",
+    "address": "57-63 Knightsbridge, London",
+    "postcode": "SW1X 7BF",
+    "phone": "07939525657",
+    "website": "",
+    "specialties": [
+      "diagnostic"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30350981305",
+    "localAuthority": "Westminster",
+    "lat": 51.5020932,
+    "lon": -0.1571954,
+    "providerName": "",
+    "ar": "Westminster"
+  },
+  {
+    "cqc_id": "1-30457529811",
+    "ods_code": "",
+    "name": "Dr Behnam Private GP",
+    "address": "Aura Centre, Charlbert Street, London",
+    "postcode": "NW8 7BT",
+    "phone": "07809669079",
+    "website": "",
+    "specialties": [
+      "consultant",
+      "private-gp"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30457529811",
+    "localAuthority": "Westminster",
+    "lat": 51.5341207,
+    "lon": -0.1684027,
+    "providerName": "",
+    "ar": "Westminster"
+  },
+  {
+    "cqc_id": "1-30389548597",
+    "ods_code": "",
+    "name": "Apollo Radiology International Limited",
+    "address": "Office 608, Tower 42, 25 Old Broad Street, London",
+    "postcode": "EC2N 1HN",
+    "phone": "03707749520",
+    "website": "https://www.inhealthgroup.com",
+    "specialties": [
+      "diagnostic"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30389548597",
+    "localAuthority": "City of London",
+    "lat": 51.515281,
+    "lon": -0.084091,
+    "providerName": "",
+    "ar": "City of London"
+  },
+  {
+    "cqc_id": "1-30481480446",
+    "ods_code": "",
+    "name": "The Bronte Clinic",
+    "address": "33 Cavendish Square, London",
+    "postcode": "W1G 0PW",
+    "phone": "02034882582",
+    "website": "https://www.thebronteclinic.com",
+    "specialties": [
+      "private-gp"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30481480446",
+    "localAuthority": "Westminster",
+    "lat": 51.515995,
+    "lon": -0.144051,
+    "providerName": "",
+    "ar": "Westminster"
   }
 ]

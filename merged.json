@@ -2555,8 +2555,8 @@
     "cqc": "Good",
     "cu": "http://www.cqc.org.uk/location/1-1168143594",
     "ar": "Kensington & Chelsea",
-    "la": 51.522362,
-    "ln": -0.217204,
+    "la": 51.522198,
+    "ln": -0.217642,
     "web": "http://www.exmoorsurgery.nhs.uk/",
     "oh": {
       "Friday": "08:00\u201318:30",
@@ -3980,8 +3980,8 @@
     "cqc": "Good",
     "cu": "http://www.cqc.org.uk/location/1-552175206",
     "ar": "Hackney",
-    "la": 51.573647,
-    "ln": -0.070035,
+    "la": 51.573975,
+    "ln": -0.071479,
     "web": "https://www.stamfordhillgrouppractice.co.uk",
     "oh": {
       "Friday": "08:00\u201318:30",
@@ -7198,13 +7198,13 @@
     "ln": -0.009153,
     "web": "http://www.burneystreetpractice.co.uk",
     "oh": {
-      "Friday": "09:00\u201318:00",
-      "Monday": "09:00\u201318:00",
+      "Friday": "08:00\u201318:00",
+      "Monday": "08:00\u201318:00",
       "Saturday": "Closed",
       "Sunday": "Closed",
-      "Thursday": "09:00\u201318:00",
-      "Tuesday": "09:00\u201318:00",
-      "Wednesday": "09:00\u201318:00"
+      "Thursday": "08:00\u201318:00",
+      "Tuesday": "08:00\u201318:00",
+      "Wednesday": "08:00\u201318:00"
     },
     "type": "NHS"
   },
@@ -8887,7 +8887,7 @@
     "cu": "http://www.cqc.org.uk/location/1-551713741",
     "ar": "Southwark",
     "la": 51.46677,
-    "ln": -0.067421,
+    "ln": -0.067407,
     "web": "http://www.sternhalllanesurgery.co.uk",
     "oh": {
       "Friday": "08:00\u201318:30",
@@ -9170,8 +9170,8 @@
     "cqc": "Good",
     "cu": "http://www.cqc.org.uk/location/1-18386402298",
     "ar": "Lambeth",
-    "la": 51.500519,
-    "ln": -0.113757,
+    "la": 51.500675,
+    "ln": -0.113433,
     "web": "http://www.waterloohealth.co.uk",
     "oh": {
       "Friday": "08:00\u201318:30",
@@ -11509,8 +11509,8 @@
     "cqc": "Good",
     "cu": "http://www.cqc.org.uk/location/1-497344407",
     "ar": "Kensington & Chelsea",
-    "la": 51.522362,
-    "ln": -0.217204,
+    "la": 51.522198,
+    "ln": -0.217642,
     "web": "https://www.barlbysurgery.co.uk",
     "oh": {
       "Friday": "08:00\u201318:30",
@@ -13456,8 +13456,8 @@
     "cqc": "Good",
     "cu": "https://www.cqc.org.uk/location/1-19559891517",
     "ar": "Westminster",
-    "la": 51.516273,
-    "ln": -0.191916,
+    "la": 51.516296,
+    "ln": -0.191656,
     "web": "http://www.newtonmedical.co.uk",
     "oh": {
       "Friday": "08:00\u201318:30",
@@ -15277,8 +15277,8 @@
     "cqc": "Good",
     "cu": "https://www.cqc.org.uk/location/1-503754864",
     "ar": "Barnet",
-    "la": 51.622044,
-    "ln": -0.277528,
+    "la": 51.622055,
+    "ln": -0.277556,
     "web": "http://www.jaimedical.nhs.uk",
     "oh": {
       "Friday": "09:30\u201318:30",
@@ -15677,8 +15677,8 @@
     "cqc": "Good",
     "cu": "https://www.cqc.org.uk/location/1-537850840",
     "ar": "Hackney",
-    "la": 51.546589,
-    "ln": -0.049488,
+    "la": 51.546619,
+    "ln": -0.049199,
     "web": "https://www.latimerhealthcentre.nhs.uk",
     "oh": {
       "Friday": "08:00\u201318:30",
@@ -17528,8 +17528,8 @@
     "cqc": "Good",
     "cu": "https://www.cqc.org.uk/location/1-545365793",
     "ar": "Hillingdon",
-    "la": 51.612022,
-    "ln": -0.423868,
+    "la": 51.611629,
+    "ln": -0.423896,
     "web": "http://www.eastburysurgery.nhs.uk",
     "oh": {
       "Friday": "08:30\u201318:30",
@@ -18515,8 +18515,8 @@
     "cqc": "Good",
     "cu": "https://www.cqc.org.uk/location/1-548936644",
     "ar": "Redbridge",
-    "la": 51.605511,
-    "ln": 0.083891,
+    "la": 51.605465,
+    "ln": 0.08386,
     "web": "http://www.chigwellmedicalcentre.co.uk",
     "oh": {
       "Friday": "08:00\u201318:30",
@@ -20112,8 +20112,8 @@
     "cqc": "Good",
     "cu": "https://www.cqc.org.uk/location/1-559517846",
     "ar": "Redbridge",
-    "la": 51.557148,
-    "ln": 0.074235,
+    "la": 51.556824,
+    "ln": 0.074307,
     "web": "https://register-with-gp.ht1.uk?gpCode=F86022&gpName=Ilford%20Medical%20Centre",
     "oh": {
       "Friday": "08:00\u201318:30",
@@ -20702,7 +20702,7 @@
     "cu": "https://www.cqc.org.uk/location/1-566718904",
     "ar": "Ealing",
     "la": 51.521351,
-    "ln": -0.265575,
+    "ln": -0.265474,
     "web": "http://www.cloisterroadsurgery.co.uk",
     "oh": {
       "Friday": "08:00\u201318:30",
@@ -24691,8 +24691,8 @@
     "cqc": "Good",
     "cu": "https://www.cqc.org.uk/location/1-545525509",
     "ar": "Tower Hamlets",
-    "la": 51.506138,
-    "ln": -0.05894,
+    "la": 51.505337,
+    "ln": -0.058542,
     "web": "http://www.wappinggrouppractice.nhs.uk",
     "oh": {
       "Friday": "08:00\u201318:30",
@@ -27631,8 +27631,8 @@
     "cqc": "",
     "cu": "https://www.cqc.org.uk/location/1-521092040",
     "ar": "Hounslow",
-    "la": 51.472912,
-    "ln": -0.366593,
+    "la": 51.471775,
+    "ln": -0.366806,
     "web": "https://hounslowfamilypractice.nhs.uk/",
     "oh": {
       "Friday": "08:00\u201318:30",
@@ -62258,5 +62258,126 @@
     "ln": -0.1671865,
     "type": "Private",
     "web": "https://www.dromclinic.com"
+  },
+  {
+    "o": "1-29692590879",
+    "n": "Enaikidigha Ltd",
+    "a": "16 Pepper Street, London",
+    "p": "E14 9RP",
+    "ph": "03338003006",
+    "s": null,
+    "c": null,
+    "pcn": "private-gp",
+    "specs": [
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-29692590879",
+    "ar": "Tower Hamlets",
+    "la": 51.496486,
+    "ln": -0.0179757,
+    "type": "Private",
+    "web": "https://www.healthcity.org.uk"
+  },
+  {
+    "o": "1-29699291275",
+    "n": "Devine Clinic",
+    "a": "4 Cavendish Square, London",
+    "p": "W1G 0PG",
+    "ph": "02081034500",
+    "s": null,
+    "c": null,
+    "pcn": "private-gp",
+    "specs": [
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-29699291275",
+    "ar": "Westminster",
+    "la": 51.5166324,
+    "ln": -0.1439535,
+    "type": "Private",
+    "web": "https://www.devineclinic.com"
+  },
+  {
+    "o": "1-30350981305",
+    "n": "Nuvia Health London LTD at The HVN Wellbeing Limited (trading as HVN)",
+    "a": "57-63 Knightsbridge, London",
+    "p": "SW1X 7BF",
+    "ph": "07939525657",
+    "s": null,
+    "c": null,
+    "pcn": "diagnostic",
+    "specs": [
+      "diagnostic"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30350981305",
+    "ar": "Westminster",
+    "la": 51.5020932,
+    "ln": -0.1571954,
+    "type": "Private",
+    "web": ""
+  },
+  {
+    "o": "1-30457529811",
+    "n": "Dr Behnam Private GP",
+    "a": "Aura Centre, Charlbert Street, London",
+    "p": "NW8 7BT",
+    "ph": "07809669079",
+    "s": null,
+    "c": null,
+    "pcn": "consultant, private-gp",
+    "specs": [
+      "consultant",
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30457529811",
+    "ar": "Westminster",
+    "la": 51.5341207,
+    "ln": -0.1684027,
+    "type": "Private",
+    "web": ""
+  },
+  {
+    "o": "1-30389548597",
+    "n": "Apollo Radiology International Limited",
+    "a": "Office 608, Tower 42, 25 Old Broad Street, London",
+    "p": "EC2N 1HN",
+    "ph": "03707749520",
+    "s": null,
+    "c": null,
+    "pcn": "diagnostic",
+    "specs": [
+      "diagnostic"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30389548597",
+    "ar": "City of London",
+    "la": 51.515281,
+    "ln": -0.084091,
+    "type": "Private",
+    "web": "https://www.inhealthgroup.com"
+  },
+  {
+    "o": "1-30481480446",
+    "n": "The Bronte Clinic",
+    "a": "33 Cavendish Square, London",
+    "p": "W1G 0PW",
+    "ph": "02034882582",
+    "s": null,
+    "c": null,
+    "pcn": "private-gp",
+    "specs": [
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30481480446",
+    "ar": "Westminster",
+    "la": 51.515995,
+    "ln": -0.144051,
+    "type": "Private",
+    "web": "https://www.thebronteclinic.com"
   }
 ]

@@ -1,10 +1,10 @@
 {
   "generated_from": "merged.json",
-  "total_records": 2659,
-  "total_records_incl_non_london": 2730,
+  "total_records": 2665,
+  "total_records_incl_non_london": 2736,
   "excluded_non_london": 71,
   "nhs_practice_count": 1087,
-  "private_clinic_count": 1572,
+  "private_clinic_count": 1578,
   "dentist_count": 0,
   "borough_count": 33,
   "pcn_count": 180,
@@ -32,7 +32,7 @@
     },
     "Westminster": {
       "nhs": 36,
-      "private": 562,
+      "private": 566,
       "dentist": 0
     },
     "Kensington & Chelsea": {
@@ -62,12 +62,12 @@
     },
     "Tower Hamlets": {
       "nhs": 29,
-      "private": 39,
+      "private": 40,
       "dentist": 0
     },
     "City of London": {
       "nhs": 1,
-      "private": 56,
+      "private": 57,
       "dentist": 0
     },
     "Haringey": {
