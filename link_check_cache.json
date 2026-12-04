@@ -1497,6 +1497,13 @@
 "status": "200",
 "strikes": 0
 },
+"https://www.devineclinic.com": {
+"checked": "2026-12-04",
+"ok": true,
+"really_ok": true,
+"status": "200",
+"strikes": 0
+},
 "https://www.dhiglobal.com": {
 "checked": "2026-11-08",
 "ok": true,
@@ -2598,6 +2605,13 @@
 },
 "https://www.healthbridgedirect.co.uk": {
 "checked": "2026-11-08",
+"ok": true,
+"really_ok": true,
+"status": "200",
+"strikes": 0
+},
+"https://www.healthcity.org.uk": {
+"checked": "2026-12-04",
 "ok": true,
 "really_ok": true,
 "status": "200",
@@ -5027,6 +5041,13 @@
 },
 "https://www.thebluetreeclinic.com": {
 "checked": "2026-11-08",
+"ok": true,
+"really_ok": true,
+"status": "200",
+"strikes": 0
+},
+"https://www.thebronteclinic.com": {
+"checked": "2026-12-04",
 "ok": true,
 "really_ok": true,
 "status": "200",
