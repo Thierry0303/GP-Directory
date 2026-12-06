@@ -23,4 +23,4 @@ jobs:
           python-version: '3.12'
 
       - name: Validate dataset
-        run: python scripts/validate_data.py data/londongp.csv
+        run: python scripts/validate_data.py gps.json
