@@ -1,0 +1,26 @@
+name: Validate data
+
+# Deliberately no `paths:` filter. If a required status check is skipped
+# because of a paths filter, it never reports back, and the pull request
+# stays blocked forever waiting for a check that will not run.
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    # This job name is what you require in the ruleset.
+    name: validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate dataset
+        run: python scripts/validate_data.py data/londongp.csv
