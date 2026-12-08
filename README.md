@@ -1,3 +1,4 @@
+
 # London GP Directory
 
 A free, data-driven directory of every NHS GP practice in London — searchable by **borough, Primary Care Network (PCN), patient experience scores, and "accepting new patients"** status.
