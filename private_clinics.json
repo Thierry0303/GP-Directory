@@ -879,7 +879,7 @@
     "address": "4 London Wall Buildings, London",
     "postcode": "EC2M 5NT",
     "phone": "0203829555",
-    "website": "https://www.tohealthltd.co.uk",
+    "website": "",
     "specialties": [
       "private-gp"
     ],
@@ -10033,7 +10033,7 @@
     "address": "10 Portman Square, London",
     "postcode": "W1H 6AZ",
     "phone": "02039210970",
-    "website": "https://www.elanlaserclinics.co.uk",
+    "website": "",
     "specialties": [
       "private-gp"
     ],
@@ -12637,7 +12637,7 @@
     "address": "195-199, Gray's Inn Road, London",
     "postcode": "WC1X 8UL",
     "phone": "",
-    "website": "https://www.medstar.app",
+    "website": "",
     "specialties": [
       "private-gp"
     ],
@@ -12733,7 +12733,7 @@
     "address": "33 Cavendish Square, London",
     "postcode": "W1G 0PW",
     "phone": "0788634776",
-    "website": "https://www.juveaaesthetics.com/",
+    "website": "",
     "specialties": [
       "private-gp"
     ],
@@ -14440,7 +14440,7 @@
     "address": "112 Harley Street, London",
     "postcode": "W1G 7JQ",
     "phone": "02072241622",
-    "website": "https://www.professionalcosmeticsurgery.co.uk",
+    "website": "",
     "specialties": [
       "plastic-surgery"
     ],
@@ -19551,7 +19551,7 @@
     "address": "1-5, Portpool Lane, London",
     "postcode": "EC1N 7UU",
     "phone": "02039888777",
-    "website": "https://www.kovalclinic.co.uk",
+    "website": "",
     "specialties": [
       "private-gp"
     ],
@@ -28051,7 +28051,7 @@
     "address": "17 Harley Street, London",
     "postcode": "W1G 9QH",
     "phone": "02074676190",
-    "website": "https://www.umediagnostics.com",
+    "website": "",
     "specialties": [
       "diagnostic",
       "private-gp"
@@ -31097,7 +31097,7 @@
     "localAuthority": "Tower Hamlets",
     "lat": 51.5046228,
     "lon": -0.0162678,
-    "providerName": "",
+    "providerName": "Cyberdoc Medical Ltd",
     "ar": "Tower Hamlets"
   },
   {
@@ -31116,7 +31116,7 @@
     "localAuthority": "Westminster",
     "lat": 51.5200273,
     "lon": -0.1499415,
-    "providerName": "",
+    "providerName": "WellHeart London Ltd",
     "ar": "Westminster"
   },
   {
@@ -31135,7 +31135,7 @@
     "localAuthority": "Kensington and Chelsea",
     "lat": 51.4944081,
     "lon": -0.1671865,
-    "providerName": "",
+    "providerName": "Drom Clinic Limited",
     "ar": "Kensington & Chelsea"
   },
   {
@@ -31154,7 +31154,7 @@
     "localAuthority": "Tower Hamlets",
     "lat": 51.496486,
     "lon": -0.0179757,
-    "providerName": "",
+    "providerName": "Enaikidigha Ltd",
     "ar": "Tower Hamlets"
   },
   {
@@ -31173,7 +31173,7 @@
     "localAuthority": "Westminster",
     "lat": 51.5166324,
     "lon": -0.1439535,
-    "providerName": "",
+    "providerName": "Devine Clinic Ltd",
     "ar": "Westminster"
   },
   {
@@ -31192,7 +31192,7 @@
     "localAuthority": "Westminster",
     "lat": 51.5020932,
     "lon": -0.1571954,
-    "providerName": "",
+    "providerName": "Nuvia Health London Ltd",
     "ar": "Westminster"
   },
   {
@@ -31212,7 +31212,7 @@
     "localAuthority": "Westminster",
     "lat": 51.5341207,
     "lon": -0.1684027,
-    "providerName": "",
+    "providerName": "Zarik Ltd",
     "ar": "Westminster"
   },
   {
@@ -31231,7 +31231,7 @@
     "localAuthority": "City of London",
     "lat": 51.515281,
     "lon": -0.084091,
-    "providerName": "",
+    "providerName": "Apollo Radiology International Limited",
     "ar": "City of London"
   },
   {
@@ -31250,6 +31250,139 @@
     "localAuthority": "Westminster",
     "lat": 51.515995,
     "lon": -0.144051,
+    "providerName": "Hilaf Limited",
+    "ar": "Westminster"
+  },
+  {
+    "cqc_id": "1-28336331672",
+    "ods_code": "",
+    "name": "The Private Physician",
+    "address": "96 Harley Street, Marylebone, London",
+    "postcode": "W1G 7HY",
+    "phone": "07535533535",
+    "website": "",
+    "specialties": [
+      "private-gp"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-28336331672",
+    "localAuthority": "Westminster",
+    "lat": 51.5209984,
+    "lon": -0.1476534,
+    "providerName": "",
+    "ar": "Westminster"
+  },
+  {
+    "cqc_id": "1-30564579105",
+    "ods_code": "",
+    "name": "MEG Health & Research Ltd",
+    "address": "Unit 434, Metal Box Factory Business Centre, 30 Great Guildford Street, London",
+    "postcode": "SE1 0HS",
+    "phone": "07702246407",
+    "website": "https://www.resolyst.com",
+    "specialties": [
+      "private-gp"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30564579105",
+    "localAuthority": "Southwark",
+    "lat": 51.5046072,
+    "lon": -0.0976639,
+    "providerName": "",
+    "ar": "Southwark"
+  },
+  {
+    "cqc_id": "1-30745426403",
+    "ods_code": "",
+    "name": "35 Great James Street Limited",
+    "address": "35 Great James Street, London",
+    "postcode": "WC1N 3HB",
+    "phone": "07775566619",
+    "website": "https://www.35greatjames.com",
+    "specialties": [
+      "private-gp"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30745426403",
+    "localAuthority": "Camden",
+    "lat": 51.5211122,
+    "lon": -0.1169598,
+    "providerName": "",
+    "ar": "Camden"
+  },
+  {
+    "cqc_id": "1-30696499325",
+    "ods_code": "",
+    "name": "MQAF Medical Ltd",
+    "address": "4 Smeaton Road, London",
+    "postcode": "SW18 5JH",
+    "phone": "07951583936",
+    "website": "",
+    "specialties": [
+      "private-gp"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30696499325",
+    "localAuthority": "Wandsworth",
+    "lat": 51.4485231,
+    "lon": -0.2000096,
+    "providerName": "",
+    "ar": "Wandsworth"
+  },
+  {
+    "cqc_id": "1-30757951664",
+    "ods_code": "",
+    "name": "London ENT Healthcare Ltd",
+    "address": "134-136 Harley Street, London",
+    "postcode": "W1G 7JY",
+    "phone": "07940549414",
+    "website": "",
+    "specialties": [
+      "ent"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30757951664",
+    "localAuthority": "Westminster",
+    "lat": 51.5225101,
+    "lon": -0.148284,
+    "providerName": "",
+    "ar": "Westminster"
+  },
+  {
+    "cqc_id": "1-30814334427",
+    "ods_code": "",
+    "name": "Anytime Radiology UK Ltd",
+    "address": "Suite V301, 1-45 Durham Street, London",
+    "postcode": "SE11 5JH",
+    "phone": "07493040415",
+    "website": "https://www.anytimerad.com/",
+    "specialties": [
+      "diagnostic"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30814334427",
+    "localAuthority": "Lambeth",
+    "lat": 51.485977,
+    "lon": -0.1183723,
+    "providerName": "",
+    "ar": "Lambeth"
+  },
+  {
+    "cqc_id": "1-30827396541",
+    "ods_code": "",
+    "name": "IVFMatters.com Ltd",
+    "address": "10 Harley Street, London",
+    "postcode": "W1G 9PF",
+    "phone": "03339399951",
+    "website": "https://www.ivfmatters.co.uk",
+    "specialties": [
+      "private-gp"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30827396541",
+    "localAuthority": "Westminster",
+    "lat": 51.517391,
+    "lon": -0.146009,
     "providerName": "",
     "ar": "Westminster"
   }

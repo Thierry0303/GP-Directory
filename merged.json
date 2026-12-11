@@ -3654,6 +3654,8 @@
     "oh": {
       "Friday": "08:00\u201318:30",
       "Monday": "08:00\u201318:30",
+      "Saturday": "Closed",
+      "Sunday": "Closed",
       "Thursday": "08:00\u201318:30",
       "Tuesday": "08:00\u201318:30",
       "Wednesday": "08:00\u201318:30"
@@ -29392,7 +29394,7 @@
     "la": 51.5171826,
     "ln": -0.0853112,
     "type": "Private",
-    "web": "https://www.tohealthltd.co.uk",
+    "web": "",
     "grp": "ToHealth Ltd"
   },
   {
@@ -39358,7 +39360,7 @@
     "la": 51.5167024,
     "ln": -0.1546597,
     "type": "Private",
-    "web": "https://www.elanlaserclinics.co.uk",
+    "web": "",
     "grp": "Elan Laser Clinics Limited"
   },
   {
@@ -42160,7 +42162,7 @@
     "la": 51.526282,
     "ln": -0.1180151,
     "type": "Private",
-    "web": "https://www.medstar.app",
+    "web": "",
     "grp": "Medstar Clinic Ltd"
   },
   {
@@ -42265,7 +42267,7 @@
     "la": 51.515995,
     "ln": -0.144051,
     "type": "Private",
-    "web": "https://www.juveaaesthetics.com/",
+    "web": "",
     "grp": "Mulberry Hospital Group Limited"
   },
   {
@@ -44131,7 +44133,7 @@
     "la": 51.5215869,
     "ln": -0.1479034,
     "type": "Private",
-    "web": "https://www.professionalcosmeticsurgery.co.uk"
+    "web": ""
   },
   {
     "o": "1-2134337761",
@@ -49670,7 +49672,7 @@
     "la": 51.5209301,
     "ln": -0.1123402,
     "type": "Private",
-    "web": "https://www.kovalclinic.co.uk",
+    "web": "",
     "grp": "Koval Prestige Health Limited"
   },
   {
@@ -58921,7 +58923,7 @@
     "la": 51.517336,
     "ln": -0.146501,
     "type": "Private",
-    "web": "https://www.umediagnostics.com",
+    "web": "",
     "grp": "UME Diagnostics Limited"
   },
   {
@@ -62217,7 +62219,8 @@
     "la": 51.5046228,
     "ln": -0.0162678,
     "type": "Private",
-    "web": "https://www.drwaynecottrell.com/"
+    "web": "https://www.drwaynecottrell.com/",
+    "grp": "Cyberdoc Medical Ltd"
   },
   {
     "o": "1-30671364016",
@@ -62237,7 +62240,8 @@
     "la": 51.5200273,
     "ln": -0.1499415,
     "type": "Private",
-    "web": "https://www.wellheartclinic.com"
+    "web": "https://www.wellheartclinic.com",
+    "grp": "WellHeart London Ltd"
   },
   {
     "o": "1-30721659275",
@@ -62257,7 +62261,8 @@
     "la": 51.4944081,
     "ln": -0.1671865,
     "type": "Private",
-    "web": "https://www.dromclinic.com"
+    "web": "https://www.dromclinic.com",
+    "grp": "Drom Clinic Limited"
   },
   {
     "o": "1-29692590879",
@@ -62297,7 +62302,8 @@
     "la": 51.5166324,
     "ln": -0.1439535,
     "type": "Private",
-    "web": "https://www.devineclinic.com"
+    "web": "https://www.devineclinic.com",
+    "grp": "Devine Clinic Ltd"
   },
   {
     "o": "1-30350981305",
@@ -62338,7 +62344,8 @@
     "la": 51.5341207,
     "ln": -0.1684027,
     "type": "Private",
-    "web": ""
+    "web": "",
+    "grp": "Zarik Ltd"
   },
   {
     "o": "1-30389548597",
@@ -62378,6 +62385,147 @@
     "la": 51.515995,
     "ln": -0.144051,
     "type": "Private",
-    "web": "https://www.thebronteclinic.com"
+    "web": "https://www.thebronteclinic.com",
+    "grp": "Hilaf Limited"
+  },
+  {
+    "o": "1-28336331672",
+    "n": "The Private Physician",
+    "a": "96 Harley Street, Marylebone, London",
+    "p": "W1G 7HY",
+    "ph": "07535533535",
+    "s": null,
+    "c": null,
+    "pcn": "private-gp",
+    "specs": [
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-28336331672",
+    "ar": "Westminster",
+    "la": 51.5209984,
+    "ln": -0.1476534,
+    "type": "Private",
+    "web": ""
+  },
+  {
+    "o": "1-30564579105",
+    "n": "MEG Health & Research Ltd",
+    "a": "Unit 434, Metal Box Factory Business Centre, 30 Great Guildford Street, London",
+    "p": "SE1 0HS",
+    "ph": "07702246407",
+    "s": null,
+    "c": null,
+    "pcn": "private-gp",
+    "specs": [
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30564579105",
+    "ar": "Southwark",
+    "la": 51.5046072,
+    "ln": -0.0976639,
+    "type": "Private",
+    "web": "https://www.resolyst.com"
+  },
+  {
+    "o": "1-30745426403",
+    "n": "35 Great James Street Limited",
+    "a": "35 Great James Street, London",
+    "p": "WC1N 3HB",
+    "ph": "07775566619",
+    "s": null,
+    "c": null,
+    "pcn": "private-gp",
+    "specs": [
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30745426403",
+    "ar": "Camden",
+    "la": 51.5211122,
+    "ln": -0.1169598,
+    "type": "Private",
+    "web": "https://www.35greatjames.com"
+  },
+  {
+    "o": "1-30696499325",
+    "n": "MQAF Medical Ltd",
+    "a": "4 Smeaton Road, London",
+    "p": "SW18 5JH",
+    "ph": "07951583936",
+    "s": null,
+    "c": null,
+    "pcn": "private-gp",
+    "specs": [
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30696499325",
+    "ar": "Wandsworth",
+    "la": 51.4485231,
+    "ln": -0.2000096,
+    "type": "Private",
+    "web": ""
+  },
+  {
+    "o": "1-30757951664",
+    "n": "London ENT Healthcare Ltd",
+    "a": "134-136 Harley Street, London",
+    "p": "W1G 7JY",
+    "ph": "07940549414",
+    "s": null,
+    "c": null,
+    "pcn": "ent",
+    "specs": [
+      "ent"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30757951664",
+    "ar": "Westminster",
+    "la": 51.5225101,
+    "ln": -0.148284,
+    "type": "Private",
+    "web": ""
+  },
+  {
+    "o": "1-30814334427",
+    "n": "Anytime Radiology UK Ltd",
+    "a": "Suite V301, 1-45 Durham Street, London",
+    "p": "SE11 5JH",
+    "ph": "07493040415",
+    "s": null,
+    "c": null,
+    "pcn": "diagnostic",
+    "specs": [
+      "diagnostic"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30814334427",
+    "ar": "Lambeth",
+    "la": 51.485977,
+    "ln": -0.1183723,
+    "type": "Private",
+    "web": "https://www.anytimerad.com/"
+  },
+  {
+    "o": "1-30827396541",
+    "n": "IVFMatters.com Ltd",
+    "a": "10 Harley Street, London",
+    "p": "W1G 9PF",
+    "ph": "03339399951",
+    "s": null,
+    "c": null,
+    "pcn": "private-gp",
+    "specs": [
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30827396541",
+    "ar": "Westminster",
+    "la": 51.517391,
+    "ln": -0.146009,
+    "type": "Private",
+    "web": "https://www.ivfmatters.co.uk"
   }
 ]

@@ -1,10 +1,10 @@
 {
   "generated_from": "merged.json",
-  "total_records": 2665,
-  "total_records_incl_non_london": 2736,
+  "total_records": 2672,
+  "total_records_incl_non_london": 2743,
   "excluded_non_london": 71,
   "nhs_practice_count": 1087,
-  "private_clinic_count": 1578,
+  "private_clinic_count": 1585,
   "dentist_count": 0,
   "borough_count": 33,
   "pcn_count": 180,
@@ -32,7 +32,7 @@
     },
     "Westminster": {
       "nhs": 36,
-      "private": 566,
+      "private": 569,
       "dentist": 0
     },
     "Kensington & Chelsea": {
@@ -42,7 +42,7 @@
     },
     "Camden": {
       "nhs": 31,
-      "private": 89,
+      "private": 90,
       "dentist": 0
     },
     "Islington": {
@@ -107,12 +107,12 @@
     },
     "Southwark": {
       "nhs": 30,
-      "private": 42,
+      "private": 43,
       "dentist": 0
     },
     "Lambeth": {
       "nhs": 40,
-      "private": 32,
+      "private": 33,
       "dentist": 0
     },
     "Lewisham": {
@@ -132,7 +132,7 @@
     },
     "Wandsworth": {
       "nhs": 37,
-      "private": 29,
+      "private": 30,
       "dentist": 0
     },
     "Merton": {
