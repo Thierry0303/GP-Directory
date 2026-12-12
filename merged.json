@@ -29394,7 +29394,7 @@
     "la": 51.5171826,
     "ln": -0.0853112,
     "type": "Private",
-    "web": "",
+    "web": "https://www.tohealthltd.co.uk",
     "grp": "ToHealth Ltd"
   },
   {
@@ -29436,7 +29436,7 @@
     "la": 51.4848787,
     "ln": -0.2222866,
     "type": "Private",
-    "web": "https://www.edermatologist.uk"
+    "web": ""
   },
   {
     "o": "1-10797130515",
@@ -34794,7 +34794,7 @@
     "la": 51.5386817,
     "ln": 0.0519936,
     "type": "Private",
-    "web": "https://www.adhdme.care",
+    "web": "",
     "grp": "ADHDME Care Limited"
   },
   {
@@ -39360,7 +39360,7 @@
     "la": 51.5167024,
     "ln": -0.1546597,
     "type": "Private",
-    "web": "",
+    "web": "https://www.elanlaserclinics.co.uk",
     "grp": "Elan Laser Clinics Limited"
   },
   {
@@ -42162,7 +42162,7 @@
     "la": 51.526282,
     "ln": -0.1180151,
     "type": "Private",
-    "web": "",
+    "web": "https://www.medstar.app",
     "grp": "Medstar Clinic Ltd"
   },
   {
@@ -42267,7 +42267,7 @@
     "la": 51.515995,
     "ln": -0.144051,
     "type": "Private",
-    "web": "",
+    "web": "https://www.juveaaesthetics.com/",
     "grp": "Mulberry Hospital Group Limited"
   },
   {
@@ -44133,7 +44133,7 @@
     "la": 51.5215869,
     "ln": -0.1479034,
     "type": "Private",
-    "web": ""
+    "web": "https://www.professionalcosmeticsurgery.co.uk"
   },
   {
     "o": "1-2134337761",
@@ -47484,7 +47484,7 @@
     "la": 51.5065947,
     "ln": -0.0961451,
     "type": "Private",
-    "web": "https://www.manual.co"
+    "web": ""
   },
   {
     "o": "1-23578704700",
@@ -49672,7 +49672,7 @@
     "la": 51.5209301,
     "ln": -0.1123402,
     "type": "Private",
-    "web": "",
+    "web": "https://www.kovalclinic.co.uk",
     "grp": "Koval Prestige Health Limited"
   },
   {
@@ -58923,7 +58923,7 @@
     "la": 51.517336,
     "ln": -0.146501,
     "type": "Private",
-    "web": "",
+    "web": "https://www.umediagnostics.com",
     "grp": "UME Diagnostics Limited"
   },
   {
@@ -62527,5 +62527,25 @@
     "ln": -0.146009,
     "type": "Private",
     "web": "https://www.ivfmatters.co.uk"
+  },
+  {
+    "o": "1-29742724051",
+    "n": "Braetha Health Ltd",
+    "a": "86 Harley Street, London",
+    "p": "W1G 7HP",
+    "ph": "",
+    "s": null,
+    "c": null,
+    "pcn": "sexual-health",
+    "specs": [
+      "sexual-health"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-29742724051",
+    "ar": "Westminster",
+    "la": 51.520389,
+    "ln": -0.147372,
+    "type": "Private",
+    "web": ""
   }
 ]

@@ -139,6 +139,13 @@
 "status": "403",
 "strikes": 0
 },
+"https://www.35greatjames.com": {
+"checked": "2026-12-12",
+"ok": true,
+"really_ok": true,
+"status": "200",
+"strikes": 0
+},
 "https://www.360medicx.co.uk": {
 "checked": "2026-12-11",
 "ok": true,
@@ -287,11 +294,11 @@
 "strikes": 0
 },
 "https://www.adhdme.care": {
-"checked": "2026-11-12",
-"ok": true,
+"checked": "2026-12-12",
+"ok": false,
 "really_ok": false,
 "status": "URLError",
-"strikes": 1
+"strikes": 2
 },
 "https://www.adhdmedics.com": {
 "checked": "2026-12-11",
@@ -425,6 +432,13 @@
 "really_ok": false,
 "status": "URLError",
 "strikes": 1
+},
+"https://www.anytimerad.com/": {
+"checked": "2026-12-12",
+"ok": true,
+"really_ok": true,
+"status": "200",
+"strikes": 0
 },
 "https://www.apn.com": {
 "checked": "2026-12-11",
@@ -931,7 +945,7 @@
 "strikes": 0
 },
 "https://www.cedars-sinai.co.uk": {
-"checked": "2026-11-12",
+"checked": "2026-12-12",
 "ok": true,
 "really_ok": true,
 "status": "200",
@@ -1918,11 +1932,11 @@
 "strikes": 0
 },
 "https://www.edermatologist.uk": {
-"checked": "2026-11-12",
-"ok": true,
+"checked": "2026-12-12",
+"ok": false,
 "really_ok": false,
 "status": "URLError",
-"strikes": 1
+"strikes": 2
 },
 "https://www.edgcare.net": {
 "checked": "2026-12-11",
@@ -1974,7 +1988,7 @@
 "strikes": 0
 },
 "https://www.ejbio.co.uk": {
-"checked": "2026-11-12",
+"checked": "2026-12-12",
 "ok": true,
 "really_ok": true,
 "status": "200",
@@ -1986,13 +2000,6 @@
 "really_ok": true,
 "status": "200",
 "strikes": 0
-},
-"https://www.elanlaserclinics.co.uk": {
-"checked": "2026-12-11",
-"ok": false,
-"really_ok": false,
-"status": "URLError",
-"strikes": 2
 },
 "https://www.electiveuk.com": {
 "checked": "2026-12-11",
@@ -2946,6 +2953,13 @@
 "status": "200",
 "strikes": 0
 },
+"https://www.ivfmatters.co.uk": {
+"checked": "2026-12-12",
+"ok": true,
+"really_ok": true,
+"status": "200",
+"strikes": 0
+},
 "https://www.ja-medical.co.uk": {
 "checked": "2026-12-11",
 "ok": true,
@@ -2994,13 +3008,6 @@
 "really_ok": true,
 "status": "200",
 "strikes": 0
-},
-"https://www.juveaaesthetics.com/": {
-"checked": "2026-12-11",
-"ok": false,
-"really_ok": false,
-"status": "401",
-"strikes": 2
 },
 "https://www.katepanter.com": {
 "checked": "2026-12-11",
@@ -3078,13 +3085,6 @@
 "really_ok": true,
 "status": "200",
 "strikes": 0
-},
-"https://www.kovalclinic.co.uk": {
-"checked": "2026-12-11",
-"ok": false,
-"really_ok": false,
-"status": "500",
-"strikes": 2
 },
 "https://www.kpgservices.com": {
 "checked": "2026-11-13",
@@ -3416,11 +3416,11 @@
 "strikes": 0
 },
 "https://www.manual.co": {
-"checked": "2026-11-12",
-"ok": true,
+"checked": "2026-12-12",
+"ok": false,
 "really_ok": false,
 "status": "429",
-"strikes": 1
+"strikes": 2
 },
 "https://www.mariestopes.org.uk": {
 "checked": "2026-12-11",
@@ -3596,13 +3596,6 @@
 "really_ok": true,
 "status": "200",
 "strikes": 0
-},
-"https://www.medstar.app": {
-"checked": "2026-12-11",
-"ok": false,
-"really_ok": false,
-"status": "503",
-"strikes": 2
 },
 "https://www.meliorclinics.co.uk/find-a-clinic/harley-street-london-botox-clinic": {
 "checked": "2026-12-11",
@@ -4311,13 +4304,6 @@
 "status": "200",
 "strikes": 0
 },
-"https://www.professionalcosmeticsurgery.co.uk": {
-"checked": "2026-12-11",
-"ok": false,
-"really_ok": false,
-"status": "URLError",
-"strikes": 2
-},
 "https://www.psychareclinic.com": {
 "checked": "2026-11-13",
 "ok": true,
@@ -4444,6 +4430,13 @@
 "status": "200",
 "strikes": 0
 },
+"https://www.resolyst.com": {
+"checked": "2026-12-12",
+"ok": true,
+"really_ok": true,
+"status": "200",
+"strikes": 0
+},
 "https://www.revereclinics.com": {
 "checked": "2026-12-11",
 "ok": true,
@@ -4492,13 +4485,6 @@
 "really_ok": true,
 "status": "200",
 "strikes": 0
-},
-"https://www.royalarsenalmedicalcentre.co.uk": {
-"checked": "2026-12-11",
-"ok": false,
-"really_ok": false,
-"status": "503",
-"strikes": 2
 },
 "https://www.royalfree.nhs.uk": {
 "checked": "2026-12-11",
@@ -5396,19 +5382,12 @@
 "status": "200",
 "strikes": 0
 },
-"https://www.tohealthltd.co.uk": {
-"checked": "2026-12-11",
+"https://www.topathome.co.uk": {
+"checked": "2026-12-12",
 "ok": false,
 "really_ok": false,
-"status": "TimeoutError",
+"status": "URLError",
 "strikes": 2
-},
-"https://www.topathome.co.uk": {
-"checked": "2026-11-12",
-"ok": true,
-"really_ok": false,
-"status": "404",
-"strikes": 1
 },
 "https://www.trailfinders.com": {
 "checked": "2026-12-11",
@@ -5542,13 +5521,6 @@
 "really_ok": true,
 "status": "200",
 "strikes": 0
-},
-"https://www.umediagnostics.com": {
-"checked": "2026-12-11",
-"ok": false,
-"really_ok": false,
-"status": "URLError",
-"strikes": 2
 },
 "https://www.unbound.living": {
 "checked": "2026-11-20",

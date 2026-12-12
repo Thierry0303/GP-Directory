@@ -879,7 +879,7 @@
     "address": "4 London Wall Buildings, London",
     "postcode": "EC2M 5NT",
     "phone": "0203829555",
-    "website": "",
+    "website": "https://www.tohealthltd.co.uk",
     "specialties": [
       "private-gp"
     ],
@@ -917,7 +917,7 @@
     "address": "45 Rosedew Road, London",
     "postcode": "W6 9ET",
     "phone": "07960061898",
-    "website": "https://www.edermatologist.uk",
+    "website": "",
     "specialties": [
       "private-gp"
     ],
@@ -5847,7 +5847,7 @@
     "address": "182-184, High Street North, London",
     "postcode": "E6 2JA",
     "phone": "07534443218",
-    "website": "https://www.adhdme.care",
+    "website": "",
     "specialties": [
       "private-gp"
     ],
@@ -10033,7 +10033,7 @@
     "address": "10 Portman Square, London",
     "postcode": "W1H 6AZ",
     "phone": "02039210970",
-    "website": "",
+    "website": "https://www.elanlaserclinics.co.uk",
     "specialties": [
       "private-gp"
     ],
@@ -10513,7 +10513,7 @@
     "address": "2 Lansdowne Road,, The Lansdowne Building, Croydon",
     "postcode": "CR9 2ER",
     "phone": "03333059004",
-    "website": "https://www.topathome.co.uk",
+    "website": "",
     "specialties": [
       "gynaecology"
     ],
@@ -12637,7 +12637,7 @@
     "address": "195-199, Gray's Inn Road, London",
     "postcode": "WC1X 8UL",
     "phone": "",
-    "website": "",
+    "website": "https://www.medstar.app",
     "specialties": [
       "private-gp"
     ],
@@ -12733,7 +12733,7 @@
     "address": "33 Cavendish Square, London",
     "postcode": "W1G 0PW",
     "phone": "0788634776",
-    "website": "",
+    "website": "https://www.juveaaesthetics.com/",
     "specialties": [
       "private-gp"
     ],
@@ -14440,7 +14440,7 @@
     "address": "112 Harley Street, London",
     "postcode": "W1G 7JQ",
     "phone": "02072241622",
-    "website": "",
+    "website": "https://www.professionalcosmeticsurgery.co.uk",
     "specialties": [
       "plastic-surgery"
     ],
@@ -17544,7 +17544,7 @@
     "address": "The Forge, Bronze Building, Level 1, 105 Sumner Street, London",
     "postcode": "SE1 9HZ",
     "phone": "02045388411",
-    "website": "https://www.manual.co",
+    "website": "",
     "specialties": [
       "private-gp"
     ],
@@ -19551,7 +19551,7 @@
     "address": "1-5, Portpool Lane, London",
     "postcode": "EC1N 7UU",
     "phone": "02039888777",
-    "website": "",
+    "website": "https://www.kovalclinic.co.uk",
     "specialties": [
       "private-gp"
     ],
@@ -28051,7 +28051,7 @@
     "address": "17 Harley Street, London",
     "postcode": "W1G 9QH",
     "phone": "02074676190",
-    "website": "",
+    "website": "https://www.umediagnostics.com",
     "specialties": [
       "diagnostic",
       "private-gp"
@@ -31383,6 +31383,25 @@
     "localAuthority": "Westminster",
     "lat": 51.517391,
     "lon": -0.146009,
+    "providerName": "",
+    "ar": "Westminster"
+  },
+  {
+    "cqc_id": "1-29742724051",
+    "ods_code": "",
+    "name": "Braetha Health Ltd",
+    "address": "86 Harley Street, London",
+    "postcode": "W1G 7HP",
+    "phone": "",
+    "website": "",
+    "specialties": [
+      "sexual-health"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-29742724051",
+    "localAuthority": "Westminster",
+    "lat": 51.520389,
+    "lon": -0.147372,
     "providerName": "",
     "ar": "Westminster"
   }
