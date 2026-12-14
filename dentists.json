@@ -12567,5 +12567,23 @@
     "lon": -0.2391125,
     "providerName": "TH Wellness Limited",
     "ar": "Richmond"
+  },
+  {
+    "cqc_id": "1-25530052499",
+    "name": "NICETEETH. Harefield",
+    "address": "3 Park Lane, Harefield, Uxbridge",
+    "postcode": "UB9 6BJ",
+    "phone": "01895544392",
+    "website": "",
+    "tags": [
+      "private"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-25530052499",
+    "localAuthority": "Hillingdon",
+    "lat": 51.6044012,
+    "lon": -0.4822285,
+    "providerName": "Nice Teeth Dental Ltd",
+    "ar": "Hillingdon"
   }
 ]
