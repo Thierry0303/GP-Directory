@@ -31404,5 +31404,24 @@
     "lon": -0.147372,
     "providerName": "Braetha Health Ltd",
     "ar": "Westminster"
+  },
+  {
+    "cqc_id": "1-30389399275",
+    "ods_code": "",
+    "name": "Harmony Health & Wellness",
+    "address": "105 Wigmore Street, London",
+    "postcode": "W1U 1QY",
+    "phone": "",
+    "website": "",
+    "specialties": [
+      "sexual-health"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30389399275",
+    "localAuthority": "Westminster",
+    "lat": 51.515296,
+    "lon": -0.154006,
+    "providerName": "",
+    "ar": "Westminster"
   }
 ]

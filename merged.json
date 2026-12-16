@@ -62549,5 +62549,25 @@
     "ln": -0.147372,
     "type": "Private",
     "web": ""
+  },
+  {
+    "o": "1-30389399275",
+    "n": "Harmony Health & Wellness",
+    "a": "105 Wigmore Street, London",
+    "p": "W1U 1QY",
+    "ph": "",
+    "s": null,
+    "c": null,
+    "pcn": "sexual-health",
+    "specs": [
+      "sexual-health"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30389399275",
+    "ar": "Westminster",
+    "la": 51.515296,
+    "ln": -0.154006,
+    "type": "Private",
+    "web": ""
   }
 ]
