@@ -31423,5 +31423,24 @@
     "lon": -0.154006,
     "providerName": "",
     "ar": "Westminster"
+  },
+  {
+    "cqc_id": "1-30259767995",
+    "ods_code": "",
+    "name": "The Precision Clinic \u2013 Knight\u2019s House",
+    "address": "128 Knights Hill, London",
+    "postcode": "SE27 0SS",
+    "phone": "02081098907",
+    "website": "",
+    "specialties": [
+      "private-gp"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30259767995",
+    "localAuthority": "Lambeth",
+    "lat": 51.4292019,
+    "lon": -0.1046308,
+    "providerName": "",
+    "ar": "Lambeth"
   }
 ]

@@ -62569,5 +62569,25 @@
     "ln": -0.154006,
     "type": "Private",
     "web": ""
+  },
+  {
+    "o": "1-30259767995",
+    "n": "The Precision Clinic \u2013 Knight\u2019s House",
+    "a": "128 Knights Hill, London",
+    "p": "SE27 0SS",
+    "ph": "02081098907",
+    "s": null,
+    "c": null,
+    "pcn": "private-gp",
+    "specs": [
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30259767995",
+    "ar": "Lambeth",
+    "la": 51.4292019,
+    "ln": -0.1046308,
+    "type": "Private",
+    "web": ""
   }
 ]
