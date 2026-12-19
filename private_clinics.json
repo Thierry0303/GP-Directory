@@ -31442,5 +31442,82 @@
     "lon": -0.1046308,
     "providerName": "",
     "ar": "Lambeth"
+  },
+  {
+    "cqc_id": "1-30484706839",
+    "ods_code": "",
+    "name": "The Westbourne Green Surgery",
+    "address": "Health at The Stowe, 260 Harrow Road, London",
+    "postcode": "W2 5ES",
+    "phone": "02034056580",
+    "website": "",
+    "specialties": [
+      "gynaecology",
+      "sexual-health"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30484706839",
+    "localAuthority": "Westminster",
+    "lat": 51.520531,
+    "lon": -0.1909419,
+    "providerName": "",
+    "ar": "Westminster"
+  },
+  {
+    "cqc_id": "1-28731185405",
+    "ods_code": "",
+    "name": "TPL Clinic",
+    "address": "22 Seymour Street, London",
+    "postcode": "W1H 7HY",
+    "phone": "02079987077",
+    "website": "",
+    "specialties": [
+      "private-gp"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-28731185405",
+    "localAuthority": "Westminster",
+    "lat": 51.5149063,
+    "lon": -0.1582491,
+    "providerName": "",
+    "ar": "Westminster"
+  },
+  {
+    "cqc_id": "1-30904166618",
+    "ods_code": "",
+    "name": "Salient Bio Laboratory",
+    "address": "Units 504-510 Cocoa Studios, The Biscuit Factory, 100 Drummond Road, London",
+    "postcode": "SE16 4DG",
+    "phone": "07776307440",
+    "website": "",
+    "specialties": [
+      "diagnostic"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30904166618",
+    "localAuthority": "Southwark",
+    "lat": 51.4933176,
+    "lon": -0.0615125,
+    "providerName": "",
+    "ar": "Southwark"
+  },
+  {
+    "cqc_id": "1-30943187132",
+    "ods_code": "",
+    "name": "Central Medical Solutions Ltd",
+    "address": "80 Great Eastern Street, London",
+    "postcode": "EC2A 3JL",
+    "phone": "",
+    "website": "",
+    "specialties": [
+      "private-gp"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30943187132",
+    "localAuthority": "Hackney",
+    "lat": 51.5258521,
+    "lon": -0.0825974,
+    "providerName": "",
+    "ar": "Hackney"
   }
 ]

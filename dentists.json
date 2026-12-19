@@ -12585,5 +12585,41 @@
     "lon": -0.4822285,
     "providerName": "Nice Teeth Dental Ltd",
     "ar": "Hillingdon"
+  },
+  {
+    "cqc_id": "1-28228439509",
+    "name": "Harley Street Specialist Hospital",
+    "address": "18-22 Queen Anne Street, London",
+    "postcode": "W1G 8HU",
+    "phone": "",
+    "website": "https://www.hssh.health",
+    "tags": [
+      "private"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-28228439509",
+    "localAuthority": "Westminster",
+    "lat": 51.5182006,
+    "lon": -0.1470175,
+    "providerName": "",
+    "ar": "Westminster"
+  },
+  {
+    "cqc_id": "1-30723292715",
+    "name": "mydentist, Domiciliary, The Grange",
+    "address": "The Grange, 1 Central Road, Morden",
+    "postcode": "SM4 5PQ",
+    "phone": "01204799799",
+    "website": "",
+    "tags": [
+      "private"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30723292715",
+    "localAuthority": "Merton",
+    "lat": 51.3984367,
+    "lon": -0.1876583,
+    "providerName": "",
+    "ar": "Merton"
   }
 ]

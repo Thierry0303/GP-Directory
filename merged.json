@@ -62589,5 +62589,86 @@
     "ln": -0.1046308,
     "type": "Private",
     "web": ""
+  },
+  {
+    "o": "1-30484706839",
+    "n": "The Westbourne Green Surgery",
+    "a": "Health at The Stowe, 260 Harrow Road, London",
+    "p": "W2 5ES",
+    "ph": "02034056580",
+    "s": null,
+    "c": null,
+    "pcn": "gynaecology, sexual-health",
+    "specs": [
+      "gynaecology",
+      "sexual-health"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30484706839",
+    "ar": "Westminster",
+    "la": 51.520531,
+    "ln": -0.1909419,
+    "type": "Private",
+    "web": ""
+  },
+  {
+    "o": "1-28731185405",
+    "n": "TPL Clinic",
+    "a": "22 Seymour Street, London",
+    "p": "W1H 7HY",
+    "ph": "02079987077",
+    "s": null,
+    "c": null,
+    "pcn": "private-gp",
+    "specs": [
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-28731185405",
+    "ar": "Westminster",
+    "la": 51.5149063,
+    "ln": -0.1582491,
+    "type": "Private",
+    "web": ""
+  },
+  {
+    "o": "1-30904166618",
+    "n": "Salient Bio Laboratory",
+    "a": "Units 504-510 Cocoa Studios, The Biscuit Factory, 100 Drummond Road, London",
+    "p": "SE16 4DG",
+    "ph": "07776307440",
+    "s": null,
+    "c": null,
+    "pcn": "diagnostic",
+    "specs": [
+      "diagnostic"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30904166618",
+    "ar": "Southwark",
+    "la": 51.4933176,
+    "ln": -0.0615125,
+    "type": "Private",
+    "web": ""
+  },
+  {
+    "o": "1-30943187132",
+    "n": "Central Medical Solutions Ltd",
+    "a": "80 Great Eastern Street, London",
+    "p": "EC2A 3JL",
+    "ph": "",
+    "s": null,
+    "c": null,
+    "pcn": "private-gp",
+    "specs": [
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30943187132",
+    "ar": "Hackney",
+    "la": 51.5258521,
+    "ln": -0.0825974,
+    "type": "Private",
+    "web": ""
   }
 ]
