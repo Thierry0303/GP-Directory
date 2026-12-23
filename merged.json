@@ -11149,7 +11149,7 @@
     "ar": "Merton",
     "la": 51.41589,
     "ln": -0.185554,
-    "web": "http://www.mertonmedical.com",
+    "web": "http://www.mertonmedical.nhs.uk",
     "oh": {
       "Friday": "08:00\u201318:30",
       "Monday": "08:00\u201320:00",
@@ -24941,8 +24941,8 @@
   {
     "o": "F84741",
     "n": "Plashet Harmony Practice",
-    "a": "Shrewsbury Road, London",
-    "p": "E7 8QR",
+    "a": "East Ham Memorial Building, 300A Shrewsbury Road, London",
+    "p": "E7 8QP",
     "ph": "02085866555",
     "s": 71.9,
     "c": 61.0,
@@ -24950,8 +24950,8 @@
     "cqc": "Good",
     "cu": "https://www.cqc.org.uk/location/1-511095306",
     "ar": "Newham",
-    "la": 51.539589,
-    "ln": 0.045374,
+    "la": 51.540928,
+    "ln": 0.0433,
     "web": "http://www.plashetharmonypractice.co.uk/",
     "oh": {
       "Friday": "08:00\u201318:30",
@@ -62675,5 +62675,66 @@
     "ln": -0.0825974,
     "type": "Private",
     "web": ""
+  },
+  {
+    "o": "1-30309819102",
+    "n": "Neko Health Park Modern",
+    "a": "Park Modern, 123 Bayswater Road, London",
+    "p": "W2 3JH",
+    "ph": "07411067308",
+    "s": null,
+    "c": null,
+    "pcn": "diagnostic",
+    "specs": [
+      "diagnostic"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30309819102",
+    "ar": "Westminster",
+    "la": 51.510474,
+    "ln": -0.1866021,
+    "type": "Private",
+    "web": "https://www.nekohealth.com"
+  },
+  {
+    "o": "1-30945899129",
+    "n": "Dr Lynette Yong t/a Pure Age Management",
+    "a": "St. Georges House, 15 Hanover Square, London",
+    "p": "W1S 1HS",
+    "ph": "07866436373",
+    "s": null,
+    "c": null,
+    "pcn": "consultant, private-gp",
+    "specs": [
+      "consultant",
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30945899129",
+    "ar": "Westminster",
+    "la": 51.51458,
+    "ln": -0.144523,
+    "type": "Private",
+    "web": ""
+  },
+  {
+    "o": "1-30932914338",
+    "n": "Herbena Medical UK Ltd",
+    "a": "The Rowe, 61 Whitechapel High Street, London",
+    "p": "E1 7PE",
+    "ph": "02034323431",
+    "s": null,
+    "c": null,
+    "pcn": "private-gp",
+    "specs": [
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30932914338",
+    "ar": "Tower Hamlets",
+    "la": 51.515556,
+    "ln": -0.0700294,
+    "type": "Private",
+    "web": "https://www.herbena.co.uk"
   }
 ]

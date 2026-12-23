@@ -31519,5 +31519,63 @@
     "lon": -0.0825974,
     "providerName": "Central Medical Solutions Ltd",
     "ar": "Hackney"
+  },
+  {
+    "cqc_id": "1-30309819102",
+    "ods_code": "",
+    "name": "Neko Health Park Modern",
+    "address": "Park Modern, 123 Bayswater Road, London",
+    "postcode": "W2 3JH",
+    "phone": "07411067308",
+    "website": "https://www.nekohealth.com",
+    "specialties": [
+      "diagnostic"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30309819102",
+    "localAuthority": "Westminster",
+    "lat": 51.510474,
+    "lon": -0.1866021,
+    "providerName": "",
+    "ar": "Westminster"
+  },
+  {
+    "cqc_id": "1-30945899129",
+    "ods_code": "",
+    "name": "Dr Lynette Yong t/a Pure Age Management",
+    "address": "St. Georges House, 15 Hanover Square, London",
+    "postcode": "W1S 1HS",
+    "phone": "07866436373",
+    "website": "",
+    "specialties": [
+      "consultant",
+      "private-gp"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30945899129",
+    "localAuthority": "Westminster",
+    "lat": 51.51458,
+    "lon": -0.144523,
+    "providerName": "",
+    "ar": "Westminster"
+  },
+  {
+    "cqc_id": "1-30932914338",
+    "ods_code": "",
+    "name": "Herbena Medical UK Ltd",
+    "address": "The Rowe, 61 Whitechapel High Street, London",
+    "postcode": "E1 7PE",
+    "phone": "02034323431",
+    "website": "https://www.herbena.co.uk",
+    "specialties": [
+      "private-gp"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30932914338",
+    "localAuthority": "Tower Hamlets",
+    "lat": 51.515556,
+    "lon": -0.0700294,
+    "providerName": "",
+    "ar": "Tower Hamlets"
   }
 ]

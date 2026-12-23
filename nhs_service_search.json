@@ -11308,9 +11308,9 @@
     "website": "https://newhamtransitionalpractice.nhs.uk/"
   },
   "F84741": {
-    "address": "Shrewsbury Road, London",
-    "lat": 51.539589,
-    "lng": 0.045374,
+    "address": "East Ham Memorial Building, 300A Shrewsbury Road, London",
+    "lat": 51.540928,
+    "lng": 0.0433,
     "name": "Plashet Harmony Practice",
     "opening": {
       "Friday": "08:00–18:30",
@@ -11322,7 +11322,7 @@
       "Wednesday": "08:00–18:30"
     },
     "phone": "02085866555",
-    "postcode": "E7 8QR",
+    "postcode": "E7 8QP",
     "status": "Visible",
     "type": "GpBranch",
     "website": "http://www.plashetharmonypractice.co.uk/"
@@ -20526,7 +20526,7 @@
     "postcode": "SW19 1DG",
     "status": "Visible",
     "type": "GpBranch",
-    "website": "http://www.mertonmedical.com"
+    "website": "http://www.mertonmedical.nhs.uk"
   },
   "H85649": {
     "address": "58 High Street Colliers Wood, Colliers Wood, London",
