@@ -62736,5 +62736,146 @@
     "ln": -0.0700294,
     "type": "Private",
     "web": "https://www.herbena.co.uk"
+  },
+  {
+    "o": "1-30562942374",
+    "n": "Harley Street Audiovestibular Clinic",
+    "a": "99 Harley Street, London",
+    "p": "W1G 6AQ",
+    "ph": "02034809630",
+    "s": null,
+    "c": null,
+    "pcn": "private-gp",
+    "specs": [
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30562942374",
+    "ar": "Westminster",
+    "la": 51.520905,
+    "ln": -0.148143,
+    "type": "Private",
+    "web": "https://www.harleyavm.com"
+  },
+  {
+    "o": "1-30665169436",
+    "n": "Sadaf Jaffari",
+    "a": "8 Hollywood Road, London",
+    "p": "SW10 9HY",
+    "ph": "",
+    "s": null,
+    "c": null,
+    "pcn": "private-gp",
+    "specs": [
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30665169436",
+    "ar": "Kensington & Chelsea",
+    "la": 51.4859645,
+    "ln": -0.1845646,
+    "type": "Private",
+    "web": "https://www.sadafjaffari.com"
+  },
+  {
+    "o": "1-30850538967",
+    "n": "Brocklebank Group Practice",
+    "a": "233 Garratt Lane, London",
+    "p": "SW18 4DU",
+    "ph": "",
+    "s": null,
+    "c": null,
+    "pcn": "gynaecology, sexual-health",
+    "specs": [
+      "gynaecology",
+      "sexual-health"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30850538967",
+    "ar": "Wandsworth",
+    "la": 51.4483267,
+    "ln": -0.188965,
+    "type": "Private",
+    "web": ""
+  },
+  {
+    "o": "1-30812315739",
+    "n": "Kerala Doctors UK",
+    "a": "84 Chesterfield Road, Leyton, London",
+    "p": "E10 6EN",
+    "ph": "07538773999",
+    "s": null,
+    "c": null,
+    "pcn": "private-gp",
+    "specs": [
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30812315739",
+    "ar": "Waltham Forest",
+    "la": 51.5745915,
+    "ln": -0.0043757,
+    "type": "Private",
+    "web": "https://www.keraladoctorsuk.co.uk"
+  },
+  {
+    "o": "1-30204015041",
+    "n": "St John's Gate Clinic",
+    "a": "16 St. John's Lane, Farringdon, London",
+    "p": "EC1M 4BS",
+    "ph": "",
+    "s": null,
+    "c": null,
+    "pcn": "private-gp",
+    "specs": [
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30204015041",
+    "ar": "Islington",
+    "la": 51.52142,
+    "ln": -0.1025755,
+    "type": "Private",
+    "web": ""
+  },
+  {
+    "o": "1-30958450300",
+    "n": "Lonura Ltd",
+    "a": "8 Dorothy Road, London",
+    "p": "SW11 2JP",
+    "ph": "07515361699",
+    "s": null,
+    "c": null,
+    "pcn": "private-gp",
+    "specs": [
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30958450300",
+    "ar": "Wandsworth",
+    "la": 51.464745,
+    "ln": -0.1633934,
+    "type": "Private",
+    "web": "https://www.lonura.co.uk"
+  },
+  {
+    "o": "1-30984474520",
+    "n": "Panacea Psych Ltd - London Administrative Base",
+    "a": "43 Grosvenor Gardens, Woodford Green",
+    "p": "IG8 0BE",
+    "ph": "02087125141",
+    "s": null,
+    "c": null,
+    "pcn": "private-gp",
+    "specs": [
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30984474520",
+    "ar": "Redbridge",
+    "la": 51.6056711,
+    "ln": 0.0280351,
+    "type": "Private",
+    "web": "https://www.panaceapsych.co.uk"
   }
 ]

@@ -2694,6 +2694,13 @@
 "status": "URLError",
 "strikes": 1
 },
+"https://www.herbena.co.uk": {
+"checked": "2026-12-24",
+"ok": true,
+"really_ok": false,
+"status": "URLError",
+"strikes": 1
+},
 "https://www.hertilityhealth.com": {
 "checked": "2026-12-11",
 "ok": true,
