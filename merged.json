@@ -62877,5 +62877,45 @@
     "ln": 0.0280351,
     "type": "Private",
     "web": "https://www.panaceapsych.co.uk"
+  },
+  {
+    "o": "1-30866340448",
+    "n": "Home PhotoRx Ltd",
+    "a": "62 Lewin Road, Streatham, London",
+    "p": "SW16 6JT",
+    "ph": "02045690456",
+    "s": null,
+    "c": null,
+    "pcn": "private-gp",
+    "specs": [
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30866340448",
+    "ar": "Lambeth",
+    "la": 51.4217924,
+    "ln": -0.1347086,
+    "type": "Private",
+    "web": ""
+  },
+  {
+    "o": "1-31009157890",
+    "n": "Syno Health Limited",
+    "a": "16 City Road, London",
+    "p": "EC1Y 2AA",
+    "ph": "02046193515",
+    "s": null,
+    "c": null,
+    "pcn": "private-gp",
+    "specs": [
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-31009157890",
+    "ar": "Islington",
+    "la": 51.522091,
+    "ln": -0.087426,
+    "type": "Private",
+    "web": "https://www.synohealth.co.uk"
   }
 ]

@@ -31711,5 +31711,43 @@
     "lon": 0.0280351,
     "providerName": "",
     "ar": "Redbridge"
+  },
+  {
+    "cqc_id": "1-30866340448",
+    "ods_code": "",
+    "name": "Home PhotoRx Ltd",
+    "address": "62 Lewin Road, Streatham, London",
+    "postcode": "SW16 6JT",
+    "phone": "02045690456",
+    "website": "",
+    "specialties": [
+      "private-gp"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30866340448",
+    "localAuthority": "Lambeth",
+    "lat": 51.4217924,
+    "lon": -0.1347086,
+    "providerName": "",
+    "ar": "Lambeth"
+  },
+  {
+    "cqc_id": "1-31009157890",
+    "ods_code": "",
+    "name": "Syno Health Limited",
+    "address": "16 City Road, London",
+    "postcode": "EC1Y 2AA",
+    "phone": "02046193515",
+    "website": "https://www.synohealth.co.uk",
+    "specialties": [
+      "private-gp"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-31009157890",
+    "localAuthority": "Islington",
+    "lat": 51.522091,
+    "lon": -0.087426,
+    "providerName": "",
+    "ar": "Islington"
   }
 ]

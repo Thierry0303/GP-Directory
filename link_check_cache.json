@@ -2884,7 +2884,7 @@
 "strikes": 0
 },
 "https://www.imydiagnostics.com": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "ok": true,
 "really_ok": true,
 "status": "200",
@@ -3063,6 +3063,13 @@
 "ok": true,
 "really_ok": true,
 "status": "403",
+"strikes": 0
+},
+"https://www.keraladoctorsuk.co.uk": {
+"checked": "2026-12-25",
+"ok": true,
+"really_ok": true,
+"status": "200",
 "strikes": 0
 },
 "https://www.kernelbiolabs.co.uk": {
@@ -3401,6 +3408,13 @@
 "status": "200",
 "strikes": 0
 },
+"https://www.lonura.co.uk": {
+"checked": "2026-12-25",
+"ok": true,
+"really_ok": false,
+"status": "URLError",
+"strikes": 1
+},
 "https://www.lovemylife.com": {
 "checked": "2026-12-11",
 "ok": true,
@@ -3514,7 +3528,7 @@
 "strikes": 1
 },
 "https://www.mealign.com": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "ok": true,
 "really_ok": true,
 "status": "200",
@@ -4157,6 +4171,13 @@
 "status": "200",
 "strikes": 0
 },
+"https://www.panaceapsych.co.uk": {
+"checked": "2026-12-25",
+"ok": true,
+"really_ok": true,
+"status": "200",
+"strikes": 0
+},
 "https://www.parissismedical.com": {
 "checked": "2026-12-11",
 "ok": true,
@@ -4558,6 +4579,13 @@
 },
 "https://www.rtnmentalhealth.co.uk": {
 "checked": "2026-12-11",
+"ok": true,
+"really_ok": true,
+"status": "200",
+"strikes": 0
+},
+"https://www.sadafjaffari.com": {
+"checked": "2026-12-25",
 "ok": true,
 "really_ok": true,
 "status": "200",
@@ -5341,7 +5369,7 @@
 "strikes": 0
 },
 "https://www.thesurgeryharrowroadwembley.co.uk": {
-"checked": "2026-11-25",
+"checked": "2026-12-25",
 "ok": true,
 "really_ok": true,
 "status": "202",
