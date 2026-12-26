@@ -62917,5 +62917,25 @@
     "ln": -0.087426,
     "type": "Private",
     "web": "https://www.synohealth.co.uk"
+  },
+  {
+    "o": "1-30760699659",
+    "n": "Memory and Brain Clinic London",
+    "a": "10 Harley Street, London",
+    "p": "W1G 9PF",
+    "ph": "02070627248",
+    "s": null,
+    "c": null,
+    "pcn": "private-gp",
+    "specs": [
+      "private-gp"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-30760699659",
+    "ar": "Westminster",
+    "la": 51.517391,
+    "ln": -0.146009,
+    "type": "Private",
+    "web": "https://www.memoryandbraincliniclondon.co.uk"
   }
 ]

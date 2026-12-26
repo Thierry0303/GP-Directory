@@ -1,10 +1,10 @@
 {
   "generated_from": "merged.json",
-  "total_records": 2691,
-  "total_records_incl_non_london": 2762,
+  "total_records": 2692,
+  "total_records_incl_non_london": 2763,
   "excluded_non_london": 71,
   "nhs_practice_count": 1087,
-  "private_clinic_count": 1604,
+  "private_clinic_count": 1605,
   "dentist_count": 0,
   "borough_count": 33,
   "pcn_count": 180,
@@ -32,7 +32,7 @@
     },
     "Westminster": {
       "nhs": 36,
-      "private": 576,
+      "private": 577,
       "dentist": 0
     },
     "Kensington & Chelsea": {

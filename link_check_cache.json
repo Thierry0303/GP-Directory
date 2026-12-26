@@ -4955,6 +4955,13 @@
 "status": "RemoteDisconnected",
 "strikes": 1
 },
+"https://www.synohealth.co.uk": {
+"checked": "2026-12-26",
+"ok": true,
+"really_ok": true,
+"status": "200",
+"strikes": 0
+},
 "https://www.syronawomen.com": {
 "checked": "2026-12-14",
 "ok": true,

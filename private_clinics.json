@@ -31749,5 +31749,24 @@
     "lon": -0.087426,
     "providerName": "",
     "ar": "Islington"
+  },
+  {
+    "cqc_id": "1-30760699659",
+    "ods_code": "",
+    "name": "Memory and Brain Clinic London",
+    "address": "10 Harley Street, London",
+    "postcode": "W1G 9PF",
+    "phone": "02070627248",
+    "website": "https://www.memoryandbraincliniclondon.co.uk",
+    "specialties": [
+      "private-gp"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30760699659",
+    "localAuthority": "Westminster",
+    "lat": 51.517391,
+    "lon": -0.146009,
+    "providerName": "",
+    "ar": "Westminster"
   }
 ]

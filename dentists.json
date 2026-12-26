@@ -12621,5 +12621,23 @@
     "lon": -0.1876583,
     "providerName": "The Domiciliary Dental Practice Limited",
     "ar": "Merton"
+  },
+  {
+    "cqc_id": "1-30956757637",
+    "name": "The Smile Collective",
+    "address": "146 High Street, Barnet",
+    "postcode": "EN5 5XP",
+    "phone": "07794114208",
+    "website": "",
+    "tags": [
+      "private"
+    ],
+    "cqc_rating": "",
+    "cqc_url": "https://www.cqc.org.uk/location/1-30956757637",
+    "localAuthority": "Barnet",
+    "lat": 51.6554165,
+    "lon": -0.201203,
+    "providerName": "",
+    "ar": "Barnet"
   }
 ]
