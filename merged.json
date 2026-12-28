@@ -62694,7 +62694,8 @@
     "la": 51.510474,
     "ln": -0.1866021,
     "type": "Private",
-    "web": "https://www.nekohealth.com"
+    "web": "https://www.nekohealth.com",
+    "grp": "Neko Health Lon Bayswater Limited"
   },
   {
     "o": "1-30945899129",
@@ -62755,7 +62756,8 @@
     "la": 51.520905,
     "ln": -0.148143,
     "type": "Private",
-    "web": "https://www.harleyavm.com"
+    "web": "https://www.harleyavm.com",
+    "grp": "Harley Street Audiovestibular Clinic Ltd"
   },
   {
     "o": "1-30665169436",
@@ -62775,7 +62777,8 @@
     "la": 51.4859645,
     "ln": -0.1845646,
     "type": "Private",
-    "web": "https://www.sadafjaffari.com"
+    "web": "https://www.sadafjaffari.com",
+    "grp": "SADAFJ Limited"
   },
   {
     "o": "1-30850538967",
@@ -62816,7 +62819,8 @@
     "la": 51.5745915,
     "ln": -0.0043757,
     "type": "Private",
-    "web": "https://www.keraladoctorsuk.co.uk"
+    "web": "https://www.keraladoctorsuk.co.uk",
+    "grp": "Doctors4All Ltd"
   },
   {
     "o": "1-30204015041",
@@ -62836,7 +62840,8 @@
     "la": 51.52142,
     "ln": -0.1025755,
     "type": "Private",
-    "web": ""
+    "web": "",
+    "grp": "Herodicus Limited"
   },
   {
     "o": "1-30958450300",
@@ -62936,6 +62941,7 @@
     "la": 51.517391,
     "ln": -0.146009,
     "type": "Private",
-    "web": "https://www.memoryandbraincliniclondon.co.uk"
+    "web": "https://www.memoryandbraincliniclondon.co.uk",
+    "grp": "Memory and Brain Clinic HS Ltd"
   }
 ]
