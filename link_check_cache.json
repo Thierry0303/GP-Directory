@@ -217,7 +217,7 @@
 "strikes": 0
 },
 "https://www.Psych2Gether.co.uk": {
-"checked": "2026-12-01",
+"checked": "2026-12-31",
 "ok": true,
 "really_ok": true,
 "status": "200",
@@ -357,11 +357,11 @@
 "strikes": 0
 },
 "https://www.aestheticbymaria.co.uk": {
-"checked": "2026-12-01",
-"ok": true,
+"checked": "2026-12-31",
+"ok": false,
 "really_ok": false,
 "status": "URLError",
-"strikes": 1
+"strikes": 2
 },
 "https://www.aestheticsbydranj.co.uk": {
 "checked": "2026-12-11",
