@@ -61514,7 +61514,7 @@
     "la": 51.4994019,
     "ln": -0.1946203,
     "type": "Private",
-    "web": "",
+    "web": "https://www.aestheticbymaria.co.uk",
     "grp": "Aesthetic by Maria Limited"
   },
   {
@@ -62943,5 +62943,25 @@
     "type": "Private",
     "web": "https://www.memoryandbraincliniclondon.co.uk",
     "grp": "Memory and Brain Clinic HS Ltd"
+  },
+  {
+    "o": "1-31023057142",
+    "n": "Oculase The Eye Clinic",
+    "a": "29a, Wimpole Street, London",
+    "p": "W1G 8GP",
+    "ph": "03301281616",
+    "s": null,
+    "c": null,
+    "pcn": "ophthalmology",
+    "specs": [
+      "ophthalmology"
+    ],
+    "cqc": "",
+    "cu": "https://www.cqc.org.uk/location/1-31023057142",
+    "ar": "Westminster",
+    "la": 51.518959,
+    "ln": -0.14837,
+    "type": "Private",
+    "web": "https://www.oculase.com"
   }
 ]
