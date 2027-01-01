@@ -80,28 +80,54 @@ jobs:
           echo "url=$URL"   >> "$GITHUB_OUTPUT"
           echo "Using: $URL"
 
+      # The survey is published once a year, in July, so from January to July the
+      # current year's file normally does not exist yet. On a scheduled run in
+      # those months that is expected: keep the committed scores and finish
+      # green. From August, on a manual run with a year or csv_url, or on a
+      # network/TLS failure, the job still fails so real breakage is visible.
       - name: Download practice CSV
+        id: download
+        env:
+          URL: ${{ steps.url.outputs.url }}
+          YEAR: ${{ steps.url.outputs.year }}
+          BUNDLE: ${{ steps.ca.outputs.bundle }}
+          EXPLICIT: ${{ github.event.inputs.year }}${{ github.event.inputs.csv_url }}
         run: |
-          set -o pipefail
-          curl --fail --location --retry 3 --retry-delay 10 --max-time 900 \
-            --cacert "${{ steps.ca.outputs.bundle }}" \
+          set -uo pipefail
+          rc=0
+          status=$(curl --fail --location --retry 3 --retry-delay 10 --max-time 900 \
+            --cacert "$BUNDLE" \
             -A "Mozilla/5.0 (compatible; GP-Directory-refresh/1.0)" \
-            -o gpps_practice.csv "${{ steps.url.outputs.url }}"
-          bytes=$(wc -c < gpps_practice.csv)
-          echo "Downloaded $bytes bytes"
-          if [ "$bytes" -lt 1000000 ]; then
-            echo "::error::Downloaded file is too small ($bytes bytes) — likely the URL path changed for ${{ steps.url.outputs.year }}. Re-run with a csv_url input, or refresh locally (see README). First bytes:"; head -c 300 gpps_practice.csv || true; exit 1
+            -w '%{http_code}' -o gpps_practice.csv "$URL") || rc=$?
+          # 22 = the server answered with an HTTP error; anything else non-zero
+          # is a connection, TLS or timeout problem.
+          if [ "$rc" -ne 0 ] && [ "$rc" -ne 22 ]; then
+            echo "::error::Download failed (curl exit $rc)."; exit 1
           fi
-          if ! head -1 gpps_practice.csv | grep -qi "overallexp"; then
-            echo "::error::CSV header has no 'overallexp' column — not the expected GPPS practice file."; exit 1
+          bytes=0
+          [ -f gpps_practice.csv ] && bytes=$(wc -c < gpps_practice.csv)
+          echo "HTTP $status, $bytes bytes"
+          if [ "$rc" -eq 0 ] && [ "$bytes" -ge 1000000 ] \
+             && head -1 gpps_practice.csv | grep -qi "overallexp"; then
+            echo "available=true" >> "$GITHUB_OUTPUT"; exit 0
           fi
+          rm -f gpps_practice.csv
+          month=$(date -u +%-m)
+          if [ -z "$EXPLICIT" ] && [ "$month" -lt 8 ]; then
+            echo "::notice::The $YEAR survey is not available yet (HTTP $status). Keeping the current scores."
+            echo "available=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          echo "::error::No valid GPPS practice CSV for $YEAR (HTTP $status, $bytes bytes). The URL path may have changed: re-run with a csv_url input, or refresh locally (see README)."
+          exit 1
 
       - name: Regenerate gpps_slim.csv
+        if: steps.download.outputs.available == 'true'
         run: |
           python3 extract_gpps_scores.py gpps_practice.csv
           rm -f gpps_practice.csv          # never commit the ~97 MB source
 
       - name: Apply scores and commit if changed
+        if: steps.download.outputs.available == 'true'
         run: |
           python3 apply_gpps_scores.py
           if git diff --quiet -- gpps_slim.csv gps.json; then
