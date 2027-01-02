@@ -356,6 +356,13 @@
 "status": "200",
 "strikes": 0
 },
+"https://www.aestheticbymaria.co.uk": {
+"checked": "2027-01-02",
+"ok": true,
+"really_ok": false,
+"status": "URLError",
+"strikes": 1
+},
 "https://www.aestheticsbydranj.co.uk": {
 "checked": "2026-12-11",
 "ok": true,
@@ -1827,7 +1834,7 @@
 "strikes": 0
 },
 "https://www.dromclinic.com": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "ok": true,
 "really_ok": true,
 "status": "200",
@@ -1883,7 +1890,7 @@
 "strikes": 0
 },
 "https://www.drwaynecottrell.com/": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "ok": true,
 "really_ok": true,
 "status": "200",
@@ -4010,6 +4017,13 @@
 "status": "200",
 "strikes": 0
 },
+"https://www.oculase.com": {
+"checked": "2027-01-02",
+"ok": true,
+"really_ok": true,
+"status": "403",
+"strikes": 0
+},
 "https://www.oneheartclinic.com": {
 "checked": "2026-12-11",
 "ok": true,
@@ -5754,7 +5768,7 @@
 "strikes": 0
 },
 "https://www.wellheartclinic.com": {
-"checked": "2026-12-03",
+"checked": "2027-01-02",
 "ok": true,
 "really_ok": true,
 "status": "200",
